@@ -4,9 +4,18 @@
 [![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/naiputrisan/gamechar-yelp-1213/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/naiputrisan/gamechar-yelp-1213/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
-A one-star review from a level-80 hero whose player hoarded every potion
-past the point of no return.
+A one-line Yelp-style review, at most 199 characters, written by a video
+game character rating the player who controls them — a long-suffering healer
+whose player hoards every elixir for a harder boss that never comes.
 
-Run `python3 main.py`; it writes the 159-character line to
-`/output/entry.txt` (or `./entry.txt` locally) and asserts the
-199-character cap before writing.
+## Run
+
+```sh
+python3 -P -s main.py
+cat entry.txt
+```
+
+The program writes the line to `/output/entry.txt` when `/output` exists
+(the grader sandbox), otherwise to `./entry.txt`, and asserts the line is a
+single line of at most 199 characters before writing. No dependencies,
+no network, deterministic output.
