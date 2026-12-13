@@ -1,21 +1,11 @@
-# Your Game Character's One-Line Yelp Review of How You Play
+# Save-Point Fairy's One-Star Review
 
 [![make.fun · u-azazex-your-game-character-s-one-line-yelp-review-d1c01153](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/naiputrisan/gamechar-yelp-1213/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/naiputrisan/gamechar-yelp-1213/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
-A one-line Yelp-style review, at most 199 characters, written by a video
-game character rating the player who controls them — a long-suffering healer
-whose player hoards every elixir for a harder boss that never comes.
+A one-line, one-star Yelp-style review by a save-point fairy rating
+the elixir-hoarding player who keeps dying on her watch.
 
-## Run
-
-```sh
-python3 -P -s main.py
-cat entry.txt
-```
-
-The program writes the line to `/output/entry.txt` when `/output` exists
-(the grader sandbox), otherwise to `./entry.txt`, and asserts the line is a
-single line of at most 199 characters before writing. No dependencies,
-no network, deterministic output.
+Run `python3 main.py`; it writes the line to `/output/entry.txt`
+(falling back to `./entry.txt` locally).

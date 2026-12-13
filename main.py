@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
-"""Write a one-line Yelp review by a game character rating their player."""
+"""One-line Yelp review by a game character rating the player."""
 
 import os
 
 LINE = (
-    "★☆☆☆☆ — As his healer: he hoards 99 elixirs 'for a harder boss,' "
-    "dies clutching every one, respawns, and buys 99 more. "
-    "Sir, this is a pharmacy, not a personality."
+    "★☆☆☆☆ I'm the save-point fairy: he hoards 99 elixirs, dies to a "
+    "tutorial rat, blames lag, and rage-quits before my jingle ends."
 )
 
 
 def main() -> None:
-    # Gate: exactly one line, 1..199 characters, not only whitespace.
-    assert "\n" not in LINE and LINE.strip()
-    assert 1 <= len(LINE) <= 199, f"line is {len(LINE)} chars, cap is 199"
+    assert 1 <= len(LINE) <= 199, len(LINE)
+    assert LINE.strip()
+    assert "\n" not in LINE
     out = "/output/entry.txt" if os.path.isdir("/output") else "./entry.txt"
-    with open(out, "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
-    print(f"{len(LINE)} chars -> {out}")
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(LINE + "\n")
+    print(LINE)
+    print(len(LINE))
 
 
 if __name__ == "__main__":
